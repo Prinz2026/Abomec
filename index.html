@@ -3,129 +3,100 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ABOMEC - Cakes, Catering & Cookies</title>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<title>Kemssy Foods - Catering Training & Catering Services</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#FFF8F0;color:#222}
-header{background:#3E1F0D;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header b{font-size:22px;color:#FFC107}
-header a{color:#fff;text-decoration:none;margin:0 8px;font-size:14px}
-.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=1200');background-size:cover;background-position:center;color:#fff;text-align:center;padding:90px 20px}
-.hero h1{font-size:38px;line-height:1.1}
-.hero h1 span{color:#FFC107}
-.hero p{margin:15px 0 25px}
-.btn{display:inline-block;background:#FFC107;color:#000;padding:13px 20px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px}
-.btn2{background:#fff;color:#000}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8f0;color:#222}
+header{background:#8b1a1a;color:white;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:22px} header b span{color:#ffcc00}
+nav a{color:white;text-decoration:none;margin-left:14px;font-size:14px}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=1200');background-size:cover;background-position:center;color:white;text-align:center;padding:70px 20px}
+.hero h1{font-size:42px;line-height:1.1} .hero h1 span{color:#ffcc00}
+.hero p{margin:16px 0;font-size:18px}
+.badge{background:#ffcc00;color:#000;padding:8px 14px;border-radius:20px;font-weight:bold;display:inline-block;margin:5px}
+.btn{background:#ffcc00;color:#000;padding:14px 24px;border:none;border-radius:30px;font-weight:bold;cursor:pointer;font-size:16px;text-decoration:none;display:inline-block;margin:6px}
+.btn2{background:white;color:#8b1a1a;padding:14px 24px;border-radius:30px;font-weight:bold;text-decoration:none;display:inline-block;margin:6px}
 section{padding:40px 20px;max-width:1000px;margin:auto}
-h2{text-align:center;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.08);padding-bottom:15px;text-align:center}
-.card img{width:100%;height:160px;object-fit:cover}
-.card h3{margin:10px 0 5px}
-.card p{font-size:14px;color:#555;padding:0 10px}
-.price{font-weight:bold;color:#B45309;margin:8px 0}
+h2{font-size:28px;margin-bottom:10px;color:#8b1a1a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.card{background:white;border:1px solid #eee;border-radius:16px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.card h3{margin-bottom:8px} .price{color:#8b1a1a;font-weight:bold;font-size:20px} .old{text-decoration:line-through;color:#999;font-size:14px}
 input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
-button{width:100%;padding:14px;background:#3E1F0D;color:#FFC107;border:none;border-radius:10px;font-weight:bold;font-size:16px}
-footer{background:#3E1F0D;color:#fff;text-align:center;padding:30px 20px}
-footer a{color:#FFC107;text-decoration:none}
+footer{background:#222;color:white;text-align:center;padding:25px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}nav{display:none}}
 </style>
 </head>
 <body>
-<header><b>ABOMEC</b><div><a href="#cakes">Cakes</a><a href="#food">Food</a><a href="#book">Book</a><a href="#learn">Learn</a><a href="#support">Support</a></div></header>
+
+<header><b>KEMSSY <span>FOODS</span></b><nav><a href="#services">Services</a><a href="#training">Training</a><a href="#book">Book Now</a><a href="https://wa.me/2348036534625">WhatsApp</a></nav></header>
+
 <div class="hero">
-<h1>ABOMEC<br><span>Cakes, Catering & Cookies</span></h1>
-<p>From Birthday Cakes to Full Event Catering — We Cover Everything.</p>
-<a class="btn" href="#book">Order Food</a>
-<a class="btn btn2" href="#book">Book Event</a>
-<a class="btn" href="#learn">Learn With Us</a>
+<span class="badge">🔥 30% OFF - LIMITED TIME</span>
+<h1>We Cook. <span>We Train.</span><br>We Cater Your Big Day.</h1>
+<p>Catering Training & Catering Services for Weddings, Birthdays, Parties & Corporate Events.</p>
+<a class="btn" href="#book">Book Catering - 30% Off</a>
+<a class="btn2" href="#training">Join 2027 Training</a>
+<p style="margin-top:14px">📞 08036534625 | 📍 Abuja & Everywhere</p>
 </div>
-<section id="cakes"><h2>Best Sellers</h2><div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"><h3>Birthday Cake</h3><p>Custom design, any flavour</p><div class="price">From ₦25,000</div><a class="btn" href="#book">Order Now</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"><h3>Cookies Pack</h3><p>Chocolate, Vanilla, Butter</p><div class="price">From ₦8,000</div><a class="btn" href="#book">Order Now</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=600"><h3>Small Chops</h3><p>Spring roll, Samosa, Puff Puff</p><div class="price">From ₦15,000</div><a class="btn" href="#book">Order Now</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=600"><h3>Full Event Catering</h3><p>Food + Cake + Decoration</p><div class="price">Custom Quote</div><a class="btn" href="#book">Book Event</a></div>
-</div></section>
 
-<section id="food"><h2>Our Services</h2><div class="grid">
-<div class="card"><h3>🎂 Cakes</h3><p>Birthday, Wedding, Celebration, Custom</p></div>
-<div class="card"><h3>🍲 Food & Catering</h3><p>Rice, Soups, Grills, Small Chops</p></div>
-<div class="card"><h3>🎈 Decoration</h3><p>Simple, Classic, Premium Packages</p></div>
-<div class="card"><h3>⛺ Event Covering</h3><p>Tables, Chairs, Canopy, Full Setup</p></div>
-</div></section>
-
-<section id="book"><h2>Book Service / Order</h2>
-<input id="b_name" placeholder="Your Name">
-<input id="b_phone" placeholder="Phone / WhatsApp">
-<select id="b_type"><option>Order Food</option><option>Order Cake</option><option>Order Cookies</option><option>Book Full Event</option><option>Decoration Only</option></select>
-<input id="b_date" type="date">
-<input id="b_location" placeholder="Event Location / Delivery Address">
-<input id="b_guests" type="number" placeholder="Number of Guests">
-<textarea id="b_msg" placeholder="Tell us what you want..."></textarea>
-<button onclick="sendBooking()">Send Booking to ABOMEC</button>
-<p id="b_ok" style="text-align:center;color:green;margin-top:10px"></p>
+<section id="services">
+<h2>Our Catering Services - 30% Off All Services</h2>
+<p>Book us for any event, we go make your guests talk about the food for long time.</p>
+<div class="grid">
+<div class="card"><h3>🎂 Weddings</h3><p>Full catering, small chops, cakes, drinks & servers. Stress-free wedding food.</p></div>
+<div class="card"><h3>🎉 Birthdays & Parties</h3><p>Small chops, finger foods, grills, rice, soups & more.</p></div>
+<div class="card"><h3>🏢 Corporate & Events</h3><p>Office lunch, seminars, conferences, end-of-year party.</p></div>
+<div class="card"><h3>🍲 Outdoor Catering</h3><p>We come to your venue with everything. You just invite guests.</p></div>
+</div>
 </section>
 
-<section id="learn"><h2>Learn With ABOMEC</h2><p style="text-align:center">For Students, NYSC, Entrepreneurs. Learn Cake, Cookie, Catering, Decoration.</p><br>
-<input id="s_name" placeholder="Full Name">
-<input id="s_phone" placeholder="Phone / WhatsApp">
-<select id="s_course"><option>Cake Baking</option><option>Cookie Baking</option><option>Catering & Cooking</option><option>Decoration</option><option>Event Planning</option><option>Full Package</option></select>
-<select id="s_duration"><option>1 Month Learning</option><option>3 Months Learning</option><option>6 Months Learning</option><option>1 Year Learning</option></select>
-<select id="s_mode"><option>Physical</option><option>Online</option></select>
-<button onclick="sendStudent()">Register To Learn</button>
-<p id="s_ok" style="text-align:center;color:green;margin-top:10px"></p>
+<section id="training" style="background:#fff0d6;border-radius:20px">
+<h2>🎓 Kemssy Foods Catering Training - 2027 Batch</h2>
+<p><b>Registration is ONGOING for 2027!</b></p>
+<p style="margin:10px 0"><span class="badge">EARLY BIRD: 30% OFF</span> Register early, pay less.</p>
+<div class="grid">
+<div class="card"><h3>What You Will Learn</h3><p>✅ Nigerian Dishes & Soups<br>✅ Continental & Intercontinental<br>✅ Small Chops & Finger Foods<br>✅ Baking, Cakes & Pastries<br>✅ Grills, Shawarma & More<br>✅ How to Start Your Own Catering Business</p></div>
+<div class="card"><h3>Why Kemssy?</h3><p>✅ Practical 100% - You go cook yourself<br>✅ Certificate after training<br>✅ Business mentorship<br>✅ No experience needed<br><br><span class="price">Early Bird - 30% Off</span><br><span>Offer ends soon!</span></p></div>
+</div>
+<a class="btn" href="#book">Register For Training Now</a>
 </section>
 
-<section id="support"><h2>Empowerment / Support</h2><p style="text-align:center">Sponsor a student, partner with us, donate equipment.</p><br>
-<input id="sp_name" placeholder="Your Name">
-<input id="sp_phone" placeholder="Phone / WhatsApp">
-<select id="sp_type"><option>Sponsor a Student</option><option>Partner With Us</option><option>Donate Equipment</option><option>Become a Trainer</option></select>
-<textarea id="sp_msg" placeholder="Your message..."></textarea>
-<button onclick="sendSupporter()">I Want To Support</button>
-<p id="sp_ok" style="text-align:center;color:green;margin-top:10px"></p>
-  </section>
-  <footer>
-<b style="color:#FFC107;font-size:20px">ABOMEC</b><br><br>
-WhatsApp: <a href="https://wa.me/2348156668384">+234 815 666 8384</a><br>
-Instagram: @abomec | TikTok: @abomec | Facebook: ABOMEC<br><br>
-© 2026 ABOMEC. All Rights Reserved.
+<section id="book">
+<h2>Book Now - Training or Catering</h2>
+<p>Fill this form, e go open WhatsApp direct to Kemssy Foods.</p>
+<input id="k_name" placeholder="Your Full Name">
+<input id="k_phone" placeholder="Your Phone Number">
+<select id="k_type">
+<option value="Catering Service - Wedding">Catering Service - Wedding</option>
+<option value="Catering Service - Birthday/Party">Catering Service - Birthday/Party</option>
+<option value="Catering Service - Corporate">Catering Service - Corporate</option>
+<option value="Catering Training 2027 - Early Bird 30% Off">Catering Training 2027 - Early Bird 30% Off</option>
+<option value="Other">Other</option>
+</select>
+<input id="k_date" type="date">
+<input id="k_location" placeholder="Event Location / Your Location">
+<input id="k_guests" type="number" placeholder="Number of Guests / For Training put 1">
+<textarea id="k_msg" placeholder="Tell us what you want - e.g. 200 guests, rice + small chops..."></textarea>
+<button class="btn" onclick="sendKemssy()">Send on WhatsApp - Get 30% Off</button>
+<p id="k_ok" style="color:green;font-weight:bold;margin-top:10px"></p>
+</section>
+
+<footer>
+<b>KEMSSY FOODS</b><br>Catering Training & Catering Services<br>📞 08036534625 | WhatsApp: <a style="color:#ffcc00" href="https://wa.me/2348036534625">Chat Us Now</a><br><br>© 2026 Kemssy Foods. All Rights Reserved.
 </footer>
 
 <script>
-const supabaseUrl = 'https://jkgtyjyoultclyqtrytp.supabase.co';
-const supabaseKey = 'sb_publishable_uQyDrONXWZThq73NGpuWxg_l8hbxlOh';
-const supabase = window.supabase.createClient(supabaseUrl, supabaseKey);
-
-async function sendBooking(){
-  const {error} = await supabase.from('abomec_bookings').insert([{
-    customer_name: document.getElementById('b_name').value,
-    phone: document.getElementById('b_phone').value,
-    event_type: document.getElementById('b_type').value,
-    event_date: document.getElementById('b_date').value,
-    location: document.getElementById('b_location').value,
-    guests: parseInt(document.getElementById('b_guests').value)||0,
-    services: document.getElementById('b_msg').value
-  }]);
-  document.getElementById('b_ok').innerText = error ? 'Error, try again' : 'Done! ABOMEC go contact you on WhatsApp.';
-}
-async function sendStudent(){
-  const {error} = await supabase.from('abomec_students').insert([{
-    full_name: document.getElementById('s_name').value,
-    phone: document.getElementById('s_phone').value,
-    course: document.getElementById('s_course').value,
-    duration: document.getElementById('s_duration').value,
-    mode: document.getElementById('s_mode').value
-  }]);
-  document.getElementById('s_ok').innerText = error ? 'Error, try again' : 'Registered! We go contact you.';
-}
-async function sendSupporter(){
-  const {error} = await supabase.from('abomec_supporters').insert([{
-    full_name: document.getElementById('sp_name').value,
-    phone: document.getElementById('sp_phone').value,
-    support_type: document.getElementById('sp_type').value,
-    message: document.getElementById('sp_msg').value
-  }]);
-  document.getElementById('sp_ok').innerText = error ? 'Error, try again' : 'Thank you for supporting ABOMEC!';
+function sendKemssy(){
+  let name=document.getElementById('k_name').value;
+  let phone=document.getElementById('k_phone').value;
+  let type=document.getElementById('k_type').value;
+  let date=document.getElementById('k_date').value;
+  let loc=document.getElementById('k_location').value;
+  let guests=document.getElementById('k_guests').value;
+  let msg=document.getElementById('k_msg').value;
+  let text="Hello Kemssy Foods, I want to book:%0AName: "+name+"%0APhone: "+phone+"%0AType: "+type+"%0ADate: "+date+"%0ALocation: "+loc+"%0AGuests: "+guests+"%0ADetails: "+msg;
+  window.open("https://wa.me/2348036534625?text="+text,"_blank");
+  document.getElementById('k_ok').innerText='Opening WhatsApp...';
 }
 </script>
 </body>
